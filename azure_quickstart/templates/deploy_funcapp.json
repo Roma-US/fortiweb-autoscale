@@ -94,7 +94,7 @@
       "name": "[variables('storageAccountName')]",
       "apiVersion": "2025-06-01",
       "location": "[variables('location')]",
-      "kind": "Storage",
+      "kind": "StorageV2",
       "properties": {
 		"minimumTlsVersion": "TLS1_2",  
         "supportsHttpsTrafficOnly": true
